@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <center>
+            <h1>Student Registration Portal</h1>
+            <h3>Chitkara University</h3>
+            <p>Register yourself by filling in the details below.</p>
+            <hr>
+        </center>
+    </header>
+
+    <main>
+        <center>
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend><b>Personal Information</b></legend>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name"
+                       pattern="[A-Za-z ]{3,40}"
+                       minlength="3" maxlength="40"
+                       title="Enter 3 to 40 letters and spaces only"
+                       required>
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email"
+                       placeholder="example@gmail.com"
+                       maxlength="100" required>
+                <br><br>
+
+                <label for="password">Create Password:</label><br>
+                <input type="password" id="password" name="password"
+                       placeholder="8 to 20 characters"
+                       minlength="8" maxlength="20"
+                       pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,20}"
+                       title="Use uppercase, lowercase and at least one number"
+                       required>
+                <br><br>
+
+                <label for="phone">Mobile Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="10-digit mobile number"
+                       pattern="[6-9][0-9]{9}"
+                       title="Enter a valid 10-digit Indian mobile number"
+                       required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob"
+                       min="1990-01-01" max="2010-12-31"
+                       required>
+                <br><br>
+
+                Gender:<br>
+                <input type="radio" id="male" name="gender"
+                       value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender"
+                       value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender"
+                       value="Other">
+                <label for="other">Other</label>
+                <br><br>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><b>Academic Information</b></legend>
+
+                <label for="course">Select Course:</label><br>
+                <select id="course" name="course" required>
+                    <option value="">-- Select Course --</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BTech">B.Tech</option>
+                    <option value="BBA">BBA</option>
+                    <option value="BCom">B.Com</option>
+                    <option value="MCA">MCA</option>
+                </select>
+                <br><br>
+
+                <label for="year">Year of Study:</label><br>
+                <select id="year" name="year" required>
+                    <option value="">-- Select Year --</option>
+                    <option value="1">First Year</option>
+                    <option value="2">Second Year</option>
+                    <option value="3">Third Year</option>
+                    <option value="4">Fourth Year</option>
+                </select>
+                <br><br>
+
+                <label for="roll">Roll Number:</label><br>
+                <input type="text" id="roll" name="roll"
+                       placeholder="e.g. 2412345209"
+                       pattern="[0-9]{12}"
+                       minlength="12"
+                       title="Enter 12 digits roll number"
+                       required>
+                <br><br>
+
+                <label for="marks">Previous Exam Percentage:</label><br>
+                <input type="number" id="marks" name="marks"
+                       min="0" max="100" step="0.01"
+                       placeholder="0 to 100" required>
+                <br><br>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><b>Additional Information</b></legend>
+
+                <p><b>Areas of Interest:</b></p>
+
+                <input type="checkbox" id="coding" name="interest" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports" name="interest" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music" name="interest" value="Music">
+                <label for="music">Music</label>
+
+                <input type="checkbox" id="arts" name="interest" value="Arts">
+                <label for="arts">Arts</label>
+                <br><br>
+
+                <label for="address">Full Address:</label><br>
+                <textarea id="address" name="address"
+                          rows="4" cols="35"
+                          minlength="10" maxlength="200"
+                          placeholder="Enter your complete address"
+                          required></textarea>
+                <br><br>
+
+                <label for="about">Tell us about yourself:</label><br>
+                <textarea id="about" name="about"
+                          rows="4" cols="35"
+                          maxlength="300"
+                          placeholder="Write up to 300 characters"></textarea>
+                <br><br>
+
+                <input type="checkbox" id="terms" name="terms"
+                       value="accepted" required>
+                <label for="terms">
+                    I confirm that the information is correct.
+                </label>
+                <br><br>
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="Register Now">
+            <input type="reset" value="Clear Form">
+
+        </form>
+        </center>
+    </main>
+
+    <footer>
+        <hr>
+        <center>
+            <p>&copy; 2026 Chitkara University | Student Registration Portal</p>
+        </center>
+    </footer>
+
+</body>
+</html>

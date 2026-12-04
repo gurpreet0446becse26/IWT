@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Gurpreet Singh</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f3f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        h2 {
+            color: #123b65;
+        }
+
+        #header {
+            background-color: #123b65;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .profile-card {
+            background-color: white;
+            width: 70%;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px;
+        }
+
+        .profile-card h2 {
+            border-bottom: 2px solid #205d91;
+            padding-bottom: 8px;
+        }
+
+        h1, h2, h3 {
+            font-family: Arial, sans-serif;
+        }
+
+        input[type="text"], input[type="email"] {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        .details p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .highlight {
+            color: #205d91;
+            font-weight: bold;
+        }
+
+        p {
+            color: gray;
+        }
+
+        .info {
+            color: green;
+        }
+
+        #special {
+            color: red;
+        }
+
+        a[target="_blank"] {
+            color: #205d91;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: orange;
+        }
+
+        button {
+            background-color: #205d91;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #123b65;
+        }
+
+        footer {
+            background-color: #123b65;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .profile-card {
+                width: 85%;
+                padding: 15px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <header id="header">
+        <h1>CHITKARA UNIVERSITY</h1>
+        <h2 style="color:white;">Student Profile</h2>
+        <p>Welcome to My Personal Profile</p>
+    </header>
+
+    <main>
+
+        <section class="profile-card">
+            <h2>Personal Information</h2>
+            <div class="details">
+                <p>
+                    <b>Student Name:</b>
+                    <span class="highlight">Gurpreet Singh</span>
+                </p>
+
+                <p>
+                    <b>University:</b>
+                    Chitkara University
+                </p>
+
+                <p>
+                    <b>Programme:</b>
+                    B.Tech Computer Science
+                </p>
+
+                <p>
+                    <b>Semester:</b>
+                    First Semester
+                </p>
+
+                <p>
+                    <b>Hobby:</b>
+                    Playing Cricket
+                </p>
+
+                <p>
+                    <b>Favourite Subject:</b>
+                    Mathematics
+                </p>
+            </div>
+
+            <section>
+                <h2>About Me</h2>
+                <p>
+                    I am a Computer Science student interested in
+                    technology, programming and learning new skills.
+                    My goal is to improve my technical knowledge
+                    and become a successful software professional.
+                </p>
+            </section>
+
+            <section>
+                <h2>My Skills</h2>
+                <ul>
+                    <li>HTML</li>
+                    <li>Basic CSS</li>
+                    <li>Problem Solving</li>
+                    <li>Basic Computer Knowledge</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>CSS Specificity Demonstration</h2>
+                <p>This paragraph uses the element selector.</p>
+                <p class="info"> This paragraph uses the class selector. </p>
+                <p id="special" class="info"> This paragraph uses the ID selector. </p>
+                <p style="color:purple;"> This paragraph uses inline CSS. </p>
+            </section>
+
+            <section>
+                <h2>Contact Information</h2>
+
+                <form>
+                    <label for="student-name">Student Name:</label>
+                    <br>
+                    <input type="text" id="student-name" placeholder="Enter your name">
+
+                    <br><br>
+
+                    <label for="student-email">Email Address:</label>
+                    <br>
+                    <input type="email" id="student-email" placeholder="Enter your email">
+
+                    <br><br>
+
+                    <button type="submit">Submit</button>
+                </form>
+
+                <br>
+
+                <a href="https://www.chitkara.edu.in/" target="_blank">
+                    Visit Chitkara University
+                </a>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p> &copy; 2026 Chitkara University </p>
+        <p>Designed by Gurpreet Singh</p>
+    </footer>
+
+</body>
+</html>

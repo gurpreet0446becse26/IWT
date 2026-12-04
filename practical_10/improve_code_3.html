@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitkara University - Student Portal</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: white;
+            color: black;
+            margin: 0;
+            line-height: 1.6;
+        }
+        #home {
+            background: url("campus.jpg") center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        #home h1 { font-size: 36px; }
+        #home h2 { font-size: 28px; }
+        nav {
+            background: rgb(55,55,172);
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            font-size: 18px;
+        }
+        main { padding: 20px; }
+        section { margin-bottom: 30px; }
+        section h2 { color: #123b65; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+        }
+        th {
+            background: #205d91;
+            color: white;
+        }
+        caption {
+            font-weight: bold;
+            padding: 10px;
+        }
+        article {
+            padding-left: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .exam { border-left: 4px solid red; }
+        .library { border-left: 4px solid green; }
+        .events { border-left: 4px solid orange; }
+        fieldset { padding: 20px; margin-bottom: 15px; }
+        input, select, textarea {
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background: #205d91;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            margin: 5px;
+            cursor: pointer;
+        }
+        button[type="reset"] { background: #666; }
+        footer {
+            background: #123b65;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header id="home">
+    <h1>CHITKARA UNIVERSITY</h1>
+    <h2>Student Portal</h2>
+    <p><i>Your Learning, Your Progress, Your Future</i></p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#courses">Courses</a>
+    <a href="#notices">Notices</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+    <section id="welcome">
+        <h2>Welcome to the Student Portal!</h2>
+        <p>This portal helps students access course information, announcements and services.</p>
+        <a href="#courses">Explore Courses</a><br>
+        <a href="#feedback">Give Feedback</a>
+    </section>
+
+    <section id="dashboard">
+        <h2>Student Dashboard</h2>
+        <p><b>Student Name:</b> Gurpreet Singh</p>
+        <p><b>Programme:</b> B.Tech Computer Science</p>
+        <p><b>Semester:</b> First Semester</p>
+        <h3>Quick Access</h3>
+        <ul>
+            <li><a href="#courses">View My Courses</a></li>
+            <li><a href="#notices">Latest Notices</a></li>
+            <li><a href="#feedback">Submit Feedback</a></li>
+        </ul>
+    </section>
+
+    <section id="courses">
+        <h2>My Courses</h2>
+        <table>
+            <caption>First Semester Course Details</caption>
+            <tr>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Credits</th>
+            </tr>
+            <tr><td>FCS</td><td>Fundamentals of Computer Science</td><td>4</td></tr>
+            <tr><td>IWT</td><td>Introduction to Web Technology</td><td>4</td></tr>
+            <tr><td>LAC</td><td>Linear Algebra and Calculus</td><td>4</td></tr>
+            <tr><td>SPC</td><td>Structured Programming Concepts</td><td>4</td></tr>
+        </table>
+    </section>
+
+    <section id="notices">
+        <h2>Latest Notices</h2>
+        <article class="exam">
+            <h3>Examination Notice</h3>
+            <p>Check your examination timetable and prepare accordingly.</p>
+        </article>
+        <article class="library">
+            <h3>Library Notice</h3>
+            <p>Students are encouraged to use the college library.</p>
+        </article>
+        <article class="events">
+            <h3>Technical Events</h3>
+            <p>Participate in upcoming technical and departmental events.</p>
+        </article>
+    </section>
+
+    <section id="feedback">
+        <h2>Student Feedback Form</h2>
+        <p>Please share your suggestions with us.</p>
+        <form>
+            <fieldset>
+                <legend><b>Feedback Details</b></legend>
+
+                <label>Full Name:</label><br>
+                <input type="text" placeholder="Enter your name" required><br>
+
+                <label>Email Address:</label><br>
+                <input type="email" placeholder="Enter your email" required><br>
+
+                <label>Feedback Subject:</label><br>
+                <select required>
+                    <option value="">Select a subject</option>
+                    <option>Courses</option>
+                    <option>Library</option>
+                    <option>College Facilities</option>
+                    <option>Others</option>
+                </select>
+
+                <fieldset>
+                    <legend>Rate Your Experience:</legend>
+                    <input type="radio" name="rating" required> Excellent<br>
+                    <input type="radio" name="rating"> Good<br>
+                    <input type="radio" name="rating"> Average
+                </fieldset>
+
+                <label>Your Feedback:</label><br>
+                <textarea rows="5" placeholder="Write your suggestions..." required></textarea><br>
+
+                <input type="checkbox" required>
+                I confirm that the information is correct.<br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+            </fieldset>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Student Support</h2>
+        <p>For academic or portal assistance, contact student support.</p>
+        <p><b>Department:</b> ccce@chitkara.edu.in</p>
+        <p><b>University:</b> admissions@chitkara.edu.in</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Chitkara University Student Portal</p>
+    <p>Designed for a better student experience.</p>
+</footer>
+
+</body>
+</html>

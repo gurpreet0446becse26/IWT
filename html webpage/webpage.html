@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn Generative AI, explore AI tools, and practice prompt engineering.">
+    <title>GenAI Learning Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071226;
+            color: #f1f5ff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0c1933;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #233b64;
+        }
+
+        header h2 {
+            color: #8b83ff;
+        }
+
+        nav {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #8b83ff;
+        }
+
+        .hero {
+            padding: 85px 7%;
+            text-align: center;
+            background: linear-gradient(135deg, #101e42, #24144b);
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #8b83ff;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 0 auto 25px;
+            color: #c5d0e8;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 23px;
+            margin: 5px;
+            background: #6558ed;
+            color: white;
+            text-decoration: none;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn:hover {
+            background: #8175ff;
+        }
+
+        .outline {
+            background: transparent;
+            border: 1px solid #8175ff;
+        }
+
+        section {
+            padding: 55px 7%;
+        }
+
+        .section-title {
+            font-size: 29px;
+            margin-bottom: 10px;
+        }
+
+        .section-desc {
+            color: #aab9d5;
+            margin-bottom: 25px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            padding: 25px 7%;
+        }
+
+        .stat, .card, .note, .prompt-box {
+            background: #101f3b;
+            border: 1px solid #263e68;
+            border-radius: 12px;
+            padding: 22px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat h3 {
+            color: #9a91ff;
+            font-size: 27px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: #8175ff;
+        }
+
+        .card .emoji {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #dcd9ff;
+        }
+
+        .card p {
+            color: #b9c6df;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .level {
+            display: inline-block;
+            background: #203d51;
+            color: #75e6d0;
+            border-radius: 20px;
+            padding: 3px 10px;
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
+
+        .card a, .tool-link {
+            color: #a59bff;
+            text-decoration: none;
+        }
+
+        .card a:hover, .tool-link:hover {
+            text-decoration: underline;
+        }
+
+        .notes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .note p {
+            color: #b9c6df;
+            margin: 10px 0;
+        }
+
+        .prompt-box {
+            margin-bottom: 20px;
+        }
+
+        .prompt-box p {
+            color: #c5d0e8;
+            margin: 12px 0;
+        }
+
+        .prompt-text {
+            background: #071226;
+            border-radius: 8px;
+            padding: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        .search {
+            width: 100%;
+            max-width: 450px;
+            padding: 13px;
+            margin-bottom: 25px;
+            background: #101f3b;
+            border: 1px solid #40547b;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .about {
+            background: #101f3b;
+            border-radius: 12px;
+            padding: 28px;
+        }
+
+        .about p {
+            color: #c5d0e8;
+            margin-top: 10px;
+        }
+
+        footer {
+            padding: 28px 7%;
+            text-align: center;
+            background: #040b18;
+            color: #aab9d5;
+            border-top: 1px solid #233b64;
+        }
+
+        footer a {
+            color: #a59bff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero {
+                padding: 60px 6%;
+            }
+
+            section {
+                padding: 40px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2>🤖 GenAI Learning Hub</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#learn">Learn AI</a>
+            <a href="#tools">AI Tools</a>
+            <a href="#prompts">Prompts</a>
+            <a href="#notes">Class Notes</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+        <h1>Learn Generative AI<br>
+            <span>One Topic at a Time.</span>
+        </h1>
+
+        <p>
+            Explore AI tools, master prompt engineering, and learn
+            practical AI skills through simple explanations and examples.
+            Start your AI learning journey with fellow students.
+        </p>
+
+        <a href="#learn" class="btn">Start Learning →</a>
+        <a href="#tools" class="btn outline">Explore AI Tools</a>
+    </div>
+
+    <!-- Statistics -->
+    <div class="stats">
+        <div class="stat">
+            <h3>10+</h3>
+            <p>Learning Topics</p>
+        </div>
+
+        <div class="stat">
+            <h3>6</h3>
+            <p>Featured AI Tools</p>
+        </div>
+
+        <div class="stat">
+            <h3>2</h3>
+            <p>Example Lessons</p>
+        </div>
+
+        <div class="stat">
+            <h3>100%</h3>
+            <p>Beginner Friendly</p>
+        </div>
+    </div>
+
+    <!-- Learn AI Section -->
+    <section id="learn">
+        <h2 class="section-title">📚 Learn Generative AI</h2>
+        <p class="section-desc">
+            Start with the fundamentals and gradually build your skills.
+        </p>
+
+        <input
+            type="search"
+            id="topicSearch"
+            class="search"
+            placeholder="Search learning topics..."
+            aria-label="Search learning topics"
+        >
+
+        <div class="cards" id="topicCards">
+
+            <div class="card">
+                <div class="emoji">🧠</div>
+                <span class="level">Beginner</span>
+                <h3>Introduction to AI</h3>
+                <p>Learn what Artificial Intelligence is and how it is used in daily life.</p>
+                <a href="#lesson1">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">✨</div>
+                <span class="level">Beginner</span>
+                <h3>Generative AI</h3>
+                <p>Understand how AI can generate text, images, audio, and other content.</p>
+                <a href="#lesson1">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💬</div>
+                <span class="level">Beginner</span>
+                <h3>Prompt Engineering</h3>
+                <p>Learn how to give AI clear instructions to get more useful responses.</p>
+                <a href="#prompts">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🖼️</div>
+                <span class="level">Beginner</span>
+                <h3>AI Image Generation</h3>
+                <p>Explore how text prompts can be used to generate images.</p>
+                <a href="#tools">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💻</div>
+                <span class="level">Intermediate</span>
+                <h3>AI Coding Tools</h3>
+                <p>Discover AI assistants that can help explain and write code.</p>
+                <a href="#tools">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🛡️</div>
+                <span class="level">Beginner</span>
+                <h3>Responsible AI</h3>
+                <p>Understand privacy, bias, incorrect answers, and responsible AI use.</p>
+                <a href="#lesson2">Learn More →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AI Tools Section -->
+    <section id="tools">
+        <h2 class="section-title">🛠️ AI Tools Directory</h2>
+        <p class="section-desc">
+            Explore popular tools and visit their official websites.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">🤖</div>
+                <h3>ChatGPT</h3>
+                <p>Useful for learning, writing, brainstorming, and coding help.</p>
+                <a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">✨</div>
+                <h3>Google Gemini</h3>
+                <p>An AI assistant for questions, learning, writing, and research.</p>
+                <a class="tool-link" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🟣</div>
+                <h3>Claude</h3>
+                <p>An AI assistant for explanations, writing, and working with information.</p>
+                <a class="tool-link" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🌐</div>
+                <h3>Microsoft Copilot</h3>
+                <p>An AI assistant for questions, content creation, and productivity.</p>
+                <a class="tool-link" href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎨</div>
+                <h3>Canva</h3>
+                <p>Create presentations, posters, and designs using creative tools.</p>
+                <a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji">👨‍💻</div>
+                <h3>GitHub Copilot</h3>
+                <p>A coding assistant that helps developers write and understand code.</p>
+                <a class="tool-link" href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Prompt Engineering Section -->
+    <section id="prompts">
+        <h2 class="section-title">💡 Prompt Engineering</h2>
+        <p class="section-desc">
+            Learn to write clear prompts and get more useful AI responses.
+        </p>
+
+        <div class="prompt-box">
+            <h3>Example 1: Study Prompt</h3>
+            <p class="prompt-text" id="prompt1">
+                Act as a friendly teacher. Explain Generative AI in simple
+                language for a beginner. Give three real-world examples
+                and five practice questions.
+            </p>
+            <button class="btn" onclick="copyPrompt('prompt1')">
+                Copy Prompt
+            </button>
+        </div>
+
+        <div class="prompt-box">
+            <h3>Example 2: Coding Prompt</h3>
+            <p class="prompt-text" id="prompt2">
+                Explain HTML forms to a first-semester computer science
+                student. Show a simple example and explain every tag.
+            </p>
+            <button class="btn" onclick="copyPrompt('prompt2')">
+                Copy Prompt
+            </button>
+        </div>
+
+        <div class="prompt-box">
+            <h3>Example 3: Project Prompt</h3>
+            <p class="prompt-text" id="prompt3">
+                Suggest five beginner-friendly Generative AI projects
+                for college students. For each project, explain its purpose,
+                required tools, and main steps.
+            </p>
+            <button class="btn" onclick="copyPrompt('prompt3')">
+                Copy Prompt
+            </button>
+        </div>
+
+        <p id="copyMessage" aria-live="polite"></p>
+    </section>
+
+    <!-- Class Notes Section -->
+    <section id="notes">
+        <h2 class="section-title">📝 My Class Notes</h2>
+        <p class="section-desc">
+            Example lessons that you can edit and replace with your actual
+            class topics.
+        </p>
+
+        <div class="notes">
+
+            <article class="note" id="lesson1">
+                <span class="level">Example Class 1</span>
+                <h3>Introduction to Generative AI</h3>
+                <p><strong>Concept:</strong> Generative AI is a type of AI
+                that can create new content, such as text, images, and code.</p>
+                <p><strong>Example:</strong> Asking an AI assistant to explain
+                a difficult topic in simple language.</p>
+                <p><strong>Practice:</strong> Write a prompt asking AI to
+                explain a computer science concept with examples.</p>
+                <p><em>Replace this example with your actual class notes.</em></p>
+            </article>
+
+            <article class="note" id="lesson2">
+                <span class="level">Example Class 2</span>
+                <h3>Writing Better AI Prompts</h3>
+                <p><strong>Concept:</strong> A prompt is an instruction or
+                question given to an AI system.</p>
+                <p><strong>Example:</strong> Specify your topic, audience,
+                desired format, and level of detail.</p>
+                <p><strong>Practice:</strong> Improve a vague question by
+                adding context and clear instructions.</p>
+                <p><em>Replace this example with your actual class notes.</em></p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">👋 About This Project</h2>
+
+        <div class="about">
+            <h3>Learning AI Together</h3>
+            <p>
+                Welcome to GenAI Learning Hub! This website is a student-led
+                learning project created to make Generative AI and AI tools
+                easier to understand for beginners.
+            </p>
+            <p>
+                As I learn new concepts in my classes, I want to share useful
+                explanations, practical examples, and learning resources
+                with other students.
+            </p>
+            <p><strong>Created by:</strong> Your Name</p>
+            <p><strong>College:</strong> Your College Name</p>
+            <p><strong>Goal:</strong> Learn, practise, and share knowledge.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>🤖 GenAI Learning Hub</h3>
+        <p>Learn AI. Explore Tools. Build Your Future.</p>
+        <p>
+            <a href="#home">Home</a> |
+            <a href="#learn">Learn AI</a> |
+            <a href="#tools">AI Tools</a> |
+            <a href="#notes">Class Notes</a>
+        </p>
+        <p>&copy; 2026 GenAI Learning Hub | Student Learning Project</p>
+    </footer>
+
+    <script>
+        // Search learning topics
+        const searchInput = document.getElementById("topicSearch");
+        const topicCards = document.querySelectorAll("#topicCards .card");
+
+        searchInput.addEventListener("input", function () {
+            const searchText = this.value.toLowerCase();
+
+            topicCards.forEach(function (card) {
+                const matches = card.textContent.toLowerCase()
+                    .includes(searchText);
+
+                card.style.display = matches ? "" : "none";
+            });
+        });
+
+        // Copy prompt text
+        async function copyPrompt(id) {
+            const promptText = document.getElementById(id).innerText;
+            const message = document.getElementById("copyMessage");
+
+            try {
+                await navigator.clipboard.writeText(promptText);
+                message.textContent = "Prompt copied successfully!";
+            } catch (error) {
+                message.textContent =
+                    "Copy was blocked by your browser. Select and copy the prompt manually.";
+            }
+        }
+    </script>
+
+</body>
+</html>

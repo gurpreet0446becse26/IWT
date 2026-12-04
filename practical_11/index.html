@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        #welcome {
+            background-color: #e8f1fa;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .highlight {
+            color: #205d91;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #123b65;
+            text-transform: uppercase;
+        }
+
+        h3, p {
+            line-height: 1.6;
+        }
+
+        .course-box p {
+            color: #444;
+        }
+
+        a:hover {
+            color: orange;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1 style="letter-spacing: 3px;"> CHITKARA UNIVERSITY </h1>
+        <p class="tagline"> Learning Today, Leading Tomorrow </p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="home">
+
+        <section id="welcome">
+
+            <h2>Welcome to Our University</h2>
+            <p> Education is the key to
+                <span class="highlight">knowledge and success.</span>
+            </p>
+            <p> Explore our academic programmes and discover opportunities for learning and growth. </p>
+
+            <button style="background-color:#205d91; color:white; padding:12px 25px; border:none; cursor:pointer;"> Explore More </button>
+
+        </section>
+
+        <section id="about">
+
+            <h2>About Us</h2>
+            <p>
+                Chitkara University provides quality education
+                and encourages students to develop their skills,
+                creativity and knowledge.
+            </p>
+
+        </section>
+
+        <section id="courses">
+
+            <h2>Our Courses</h2>
+            <div class="course-container">
+
+                <div class="course-box">
+                    <h3>Computer Science</h3>
+                    <p>
+                        Learn programming, software development and modern technologies.
+                    </p>
+                </div>
+
+                <div class="course-box">
+                    <h3>Information Technology</h3>
+                    <p>
+                        Explore web development, networking and information systems.
+                    </p>
+                </div>
+
+                <div class="course-box">
+                    <h3>Data Science</h3>
+                    <p>
+                        Understand data analysis, statistics and artificial intelligence.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <h2>Contact Us</h2>
+            <p>Email: Students@chitkara.edu.in</p>
+            <p>University: admissions@chitkara.edu.in</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
